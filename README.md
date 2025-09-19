@@ -1,14 +1,13 @@
-````markdown
 # UpliftBandits <span style="font-size:70%">(Causal Reward Modeling for Contextual Bandits)</span>
 
 <p align="center">
-  <a href="https://www.uva.nl/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Universiteit_van_Amsterdam_logo.svg" alt="UvA Logo" height="60">
-  </a>
-  <a href="https://www.kpn.com/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/KPN_logo.svg" alt="KPN Logo" height="60">
+  <a href="https://en.wikipedia.org/wiki/File:Amsterdamuniversitylogo.svg" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Amsterdamuniversitylogo.svg" alt="UvA Logo" height="60">
   </a>
 </p>
+
+
+
 
 <div align="center">
 
@@ -122,3 +121,4 @@ Made with ❤️ at the University of Amsterdam & KPN
 
 </div>
 ```
+
