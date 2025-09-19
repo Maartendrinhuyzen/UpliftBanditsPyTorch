@@ -35,11 +35,6 @@ This repository implements **uplift-focused contextual bandits**, optimized for 
 - **ZI-UpliFT-bandit** – Zero-inflated UpliFT  
 
 All evaluated on the **Hillstrom e-mail marketing dataset** with replay-based offline evaluation.
-
-<p align="center">
-  <img src="docs/figures/hillstrom.png" alt="Hillstrom Dataset Illustration" width="70%">
-</p>
-
 ---
 
 ## Installation
@@ -121,4 +116,5 @@ Made with ❤️ at the University of Amsterdam & KPN
 
 </div>
 ```
+
 
